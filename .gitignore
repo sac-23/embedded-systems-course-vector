@@ -1,0 +1,7 @@
+*.o
+*.gch
+*.out
+student
+*~
+*.swp
+.vscode/
