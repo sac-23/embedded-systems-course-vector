@@ -124,9 +124,12 @@ Enter your choice: s
 ------------------------------------------------------------
 Rollno   Name    Percentage
 ------------------------------------------------------------
-1        Rahul   78.50
-2        Priya   85.25
-3        Arjun   91.00
+1        sachin  99.00
+2        siva    95.00
+3        ragul   85.00
+4        mahesh  80.00
+5        ragul   55.00
+6        suban   78.00
 ------------------------------------------------------------
 ```
 
@@ -137,8 +140,11 @@ Rollno   Name    Percentage
 Records are stored in `student.dat` using tab-separated values (`Rollno\tName\tPercentage`):
 
 ```text
-1	Rahul	78.50
-2	Priya	85.25
-3	Arjun	91.00
+1        sachin  99.00
+2        siva    95.00
+3        ragul   85.00
+4        mahesh  80.00
+5        ragul   55.00
+6        suban   78.00
 ```
 
