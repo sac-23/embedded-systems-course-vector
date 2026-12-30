@@ -65,7 +65,7 @@ void deleteRecord(sll **ptr){
 		}
 		free(dnarray);
 	}
-	else if (dchoice == 'R' dchoice == 'r'){
+	else if (dchoice == 'R' || dchoice == 'r'){
 		printf("\n\033[1;30mEnter rollno: \033[m");
 		scanf("%d",&drollno);
 		if (deletebyrollno(ptr,drollno))

@@ -17,7 +17,7 @@ int main() {
 		case 'V': saveRecords(hptr); break;
 		case 'E': exitProcess(&hptr); break;
 		case 'T': sortRecord(hptr); break;
-		case 'L': deleteRecordStorage(&hptr); break;
+		case 'L': deleteRecordStorage(&hptr,1); break;
 		case 'R': ReverseRecordStorage(&hptr); break;
 		default: printf("\033[1;33mInvalid choice\n\033[0m"); break;
 		}
